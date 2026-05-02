@@ -59,10 +59,9 @@ Creating a pet with an extremely long name (1000 characters)
 - The API returns an array of pets matching the requested status  
 - Response structure is consistent and valid JSON array
 
---
 
 ## Test run:
-
+```
 PASS  ./pet.test.js
   Swagger Petstore API tests
     √ POST /pet - create new pet (536 ms)
@@ -73,14 +72,13 @@ PASS  ./pet.test.js
     √ POST /pet - missing required field (476 ms)
     √ POST /pet - very long name (473 ms)
     √ GET /pet/findByStatus - query parameter (730 ms)
-
+```
 Test Suites: 1 passed, 1 total
 Tests:       8 passed, 8 total
 Snapshots:   0 total
 Time:        4.458 s, estimated 5 s
 Ran all test suites.
 
---
 
 ## Observations
 
@@ -88,9 +86,8 @@ Ran all test suites.
 - Data persistence works as expected across requests  
 - Error handling is not fully consistent for invalid input cases  
 - Some invalid requests still return `200 OK` instead of proper validation errors  
-- Query parameter filtering works correctly and returns expected results  
+- Query parameter filtering works correctly and returns expected results
 
---
 
 ## Conclusion
 
