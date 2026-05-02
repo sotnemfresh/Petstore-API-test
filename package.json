@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "API test for Swagger Petstore",
   "scripts": {
-    "test": "jest"
+    "test": "jest --coverage"
   },
   "dependencies": {
     "jest": "^30.3.0",
