@@ -72,12 +72,12 @@ PASS  ./pet.test.js
     √ POST /pet - missing required field (476 ms)
     √ POST /pet - very long name (473 ms)
     √ GET /pet/findByStatus - query parameter (730 ms)
-```
 Test Suites: 1 passed, 1 total
 Tests:       8 passed, 8 total
 Snapshots:   0 total
 Time:        4.458 s, estimated 5 s
 Ran all test suites.
+```
 
 
 ## Observations
